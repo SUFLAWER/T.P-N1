@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3</title>
+</head>
+<body>
+
+<script>
+
+let num1 = Number(prompt("Ingresá el primer número"));
+let num2 = Number(prompt("Ingresá el segundo número"));
+let operador = prompt("Ingresá un operador (+, -, *, /, %)");
+
+let resultado;
+
+if (operador === "+") {
+
+    resultado = num1 + num2;
+
+} else if (operador === "-") {
+
+    resultado = num1 - num2;
+
+} else if (operador === "*") {
+
+    resultado = num1 * num2;
+
+} else if (operador === "/") {
+
+    resultado = num2 !== 0
+        ? num1 / num2
+        : "No se puede dividir por cero";
+
+} else if (operador === "%") {
+
+    resultado = num2 !== 0
+        ? num1 % num2
+        : "No se puede dividir por cero";
+
+} else {
+
+    resultado = "Operador inválido";
+}
+
+console.log("Resultado:", resultado);
+
+document.write("<h1>Ejercicio 3</h1>");
+document.write("Resultado: " + resultado);
+
+</script>
+
+</body>
+</html>
